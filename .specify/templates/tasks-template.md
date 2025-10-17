@@ -2,6 +2,9 @@
 description: "Task list template for feature implementation"
 ---
 
+*NOTE: All tasks must be compliant with the project constitution (`.specify/memory/constitution.md`), especially regarding testing, modularity, and configurability.*
+
+
 # Tasks: [FEATURE NAME]
 
 **Input**: Design documents from `/specs/[###-feature-name]/`

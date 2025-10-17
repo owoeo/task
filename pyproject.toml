@@ -1,0 +1,29 @@
+[project]
+name = "game-automation-core"
+version = "0.1.0"
+description = "A library for automating game actions based on screen capture."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "mss",
+    "opencv-python-headless",
+    "pytesseract",
+    "pynput",
+    "pytest",
+    "numpy",
+    "pywinctl",
+    "toml",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "W", "I"]

@@ -77,6 +77,9 @@
 
 ## Requirements *(mandatory)*
 
+*NOTE: All requirements must align with the principles defined in the project constitution (`.specify/memory/constitution.md`).*
+
+
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
   Fill them out with the right functional requirements.

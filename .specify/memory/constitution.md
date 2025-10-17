@@ -1,50 +1,57 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT
+
+- Version: 0.0.0 -> 1.0.0
+- New Principles:
+    - Performance & Efficiency
+    - Reliability & Resilience
+    - Modularity & Extensibility
+    - Configurability & Control
+    - Ethical & Responsible Use
+- Sections Added:
+    - Technical Standards
+    - Development & Testing
+- Templates Requiring Updates:
+    - [ ] .specify/templates/plan-template.md
+    - [ ] .specify/templates/spec-template.md
+    - [ ] .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# Game Frame Automation Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Performance & Efficiency
+Automation must be optimized to minimize CPU, GPU, and memory usage to avoid impacting the performance of the target game or application. Frame capture and processing should be as fast and lightweight as possible.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Reliability & Resilience
+Automation scripts must be robust and capable of handling unexpected game states, UI changes, errors, and interruptions. They should include error handling and recovery mechanisms to ensure stable, long-term operation.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Modularity & Extensibility
+All components, from frame capture to image recognition and input control, must be designed as reusable and independent modules. The architecture must support easy extension for different games, tasks, or automation logic.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Configurability & Control
+All critical operational parameters (e.g., screen coordinates, image thresholds, timings, hotkeys) must be externalized into configuration files. This allows users to tune and adapt the automation without modifying the source code.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Ethical & Responsible Use
+The tool is developed for legitimate and responsible automation purposes. It MUST NOT be used for malicious activities, to gain an unfair advantage in competitive environments, or to violate the terms of service of any game or application.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Technical Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- **Frame Capture**: Employ the most efficient and low-latency screen capture methods available for the target operating system.
+- **Image Processing**: Utilize high-performance libraries like OpenCV for all image recognition, template matching, and analysis tasks.
+- **Input Simulation**: Use reliable and discreet system-level APIs for simulating mouse and keyboard inputs.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development & Testing
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- **Unit Tests**: All core functions, especially image processing algorithms and state management logic, must be covered by unit tests.
+- **Integration Tests**: Develop integration tests that use mock game environments or recorded video sequences to verify the end-to-end automation logic.
+- **Code Style**: All Python code must adhere strictly to the PEP 8 style guide.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- All code contributions must be peer-reviewed to ensure compliance with these principles.
+- Any new feature or significant change requires the creation or update of corresponding tests.
+- Amendments to this constitution require team consensus and a documented rationale.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-10-17 | **Last Amended**: 2025-10-17

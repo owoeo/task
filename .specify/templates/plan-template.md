@@ -31,7 +31,14 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+
+- **Performance**: Does the proposed design prioritize efficient frame capture and processing?
+- **Reliability**: Does the plan account for error handling and recovery from unexpected game states?
+- **Modularity**: Is the feature broken down into reusable components?
+- **Configurability**: Are key parameters externalized to configuration files?
+- **Testing**: Does the plan include unit and integration tests for the new functionality?
+- **Ethical Use**: Does the feature adhere to the principle of responsible automation?
+
 
 ## Project Structure
 
